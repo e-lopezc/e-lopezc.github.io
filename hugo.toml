@@ -2,7 +2,7 @@ title = "Elias Lopez"
 baseURL = 'https://e-lopezc.github.io'
 
 # This is what goes in <html lang="">
-languageCode = 'en-us'
+locale = 'en-us'
 
 # This defines how dates are formatted
 defaultContentLanguage = "en-gb"
@@ -62,9 +62,8 @@ name = 'Posts'
 url = '/posts/'
 weight = 20
 [[menu.main]]
-pageRef = "/pages/about"
+pageRef = "/about"
 name = 'About'
-url = '/about/'
 weight = 30
 
 
@@ -74,7 +73,7 @@ defaultColor = "dark"    # set color mode: dark, light, auto
 # Setting it to 'auto' applies the color scheme based on the visitor's device color preference.If you don't specify anything, ignore this parameter, or leave it blank,
 # the default value is set to 'auto'.
 # You can take a look at layouts/index.html for more information.
-description = "Minimal Hugo blog theme with light and dark mode support"
+description = "Elías López, Cloud & Platform Engineer in Dublin. Writing on reliability, cost and automation on AWS and Kubernetes."
 mainSections = ['posts']
 toc = true                                                               # set to false to disable table of contents 'globally'
 tocOpen = false                                                          # set to true to open table of contents by default

@@ -9,7 +9,7 @@ author = 'Elias Lopez'
 
 It's been a while since I made the jump to Site Reliability Engineering (SRE), and I've been reflecting about this career shift lately.
 
-After 10+ years troubleshooting critical problems in telecom, cybersecurity, and financial systems, I decided it was time for a new challenge. Moving to SRE felt like the natural next step in my career when looking for career progression.
+After years troubleshooting critical problems in telecom, cybersecurity, and financial systems, I decided it was time for a new challenge. Moving to SRE felt like the natural next step in my career when looking for career progression.
 
 My years in support showed me that behind every application failure, there's always a story. Each problem I solved taught me how to think step-by-step, stay calm when things go wrong, and always remember how issues affect real users.
 
